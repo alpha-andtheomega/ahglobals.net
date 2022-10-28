@@ -38,14 +38,20 @@
       $(this).addClass("active");
     });
 
-    var elem = $("#masonry");
-    elem.masonry({
-      itemSelector: ".grid-item",
-      percentPosition: true,
-    });
-    elem.masonry("once", "layoutComplete", function () {
-      console.log("layout is complete, just once");
-      window.location.reload();
+    // with jQuery
+    var $elem = $("#masonry");
+
+    // initialize Masonry after all images have loaded
+    $elem.imagesLoaded(function () {
+      $elem.masonry({
+        itemSelector: ".grid-item",
+        percentPosition: true,
+      });
+
+      $elem.masonry("once", "layoutComplete", function () {
+        console.log("layout is complete, just once");
+        window.location.reload();
+      });
     });
   });
 })(jQuery);
