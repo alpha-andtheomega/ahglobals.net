@@ -38,9 +38,14 @@
       $(this).addClass("active");
     });
 
-    $("#masonry").masonry({
+    var elem = $("#masonry");
+    elem.masonry({
       itemSelector: ".grid-item",
       percentPosition: true,
+    });
+    elem.masonry("once", "layoutComplete", function () {
+      console.log("layout is complete, just once");
+      window.location.reload();
     });
   });
 })(jQuery);
