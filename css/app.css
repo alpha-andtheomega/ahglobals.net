@@ -1150,7 +1150,7 @@ a:hover {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(253, 181, 45, 0.9);
+  background: rgba(253, 181, 45, 0.4);
   transition: 0.3s all;
 }
 
