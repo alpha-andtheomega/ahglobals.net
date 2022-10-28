@@ -1610,3 +1610,14 @@ a:hover {
     font-size: 100px;
   }
 }
+
+.masonry .grid-item {
+  margin-bottom: 0;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .masonry .grid-item {
+    width: 50%;
+  }
+}
