@@ -41,7 +41,6 @@
     $("#masonry").masonry({
       itemSelector: ".grid-item",
       percentPosition: true,
-      stagger: 15,
     });
   });
 })(jQuery);

@@ -1616,6 +1616,10 @@ a:hover {
   width: 100%;
 }
 
+.masonry .grid-item img {
+  border-radius: 0.5rem;
+}
+
 @media (min-width: 768px) {
   .masonry .grid-item {
     width: 50%;
