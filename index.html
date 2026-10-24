@@ -12,12 +12,13 @@
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
-    <title>Home Appliance Parts Supplier &amp; Exporter, Thailand | A.H. Global Co. Ltd.</title>
+    <title>Home Appliance Parts Supplier &amp; Exporter, Thailand | A.H. Global Co., Ltd.</title>
     <meta name="description" content="Bangkok supplier of original and OEM Made-in-Thailand washing machine, air conditioner and refrigerator parts. Exporting worldwide since 2012.">
 
     <!-- Social sharing (WhatsApp, Facebook, LinkedIn previews) -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="A.H. Global Co. Ltd. | Home Appliance Parts Supplier, Thailand">
+    <meta property="og:title" content="A.H. Global Co., Ltd. | Home Appliance Parts Supplier, Thailand">
+    <meta property="og:image" content="https://ahglobals.net/images/logo-full.jpg">
     <meta property="og:description" content="Original and OEM Made-in-Thailand washing machine, air conditioner and refrigerator parts. Exporting worldwide since 2012.">
 
     <!-- Business info for search engines -->
@@ -25,7 +26,9 @@
     {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "A.H. Global Co. Ltd.",
+        "name": "A.H. Global Co., Ltd.",
+        "alternateName": "شركة إيه إتش جلوبال المحدودة",
+        "logo": "https://ahglobals.net/images/logo-full.jpg",
         "description": "Supplier and exporter of original and OEM Made-in-Thailand home appliance parts: washing machine, air conditioner and refrigerator parts.",
         "foundingDate": "2012",
         "email": "iti_intel@hotmail.com",
@@ -134,6 +137,62 @@
             font-size: 20px;
             border-bottom: 1px solid #dcdcdc;
         }
+
+        /* Navbar: keep the longer company name on one line on small phones */
+        @media (max-width: 420px) {
+            .navbar-brand h3 {
+                font-size: 18px;
+            }
+        }
+
+        /* Logo in the hero */
+        .hero-logo {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 991px) {
+            .hero-logo {
+                max-width: 220px;
+                margin-top: 28px;
+            }
+        }
+
+        /* Facts strip under the hero */
+        .facts-strip {
+            background: #fff;
+            border-top: 3px solid #c8a24a;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 22px 0;
+        }
+
+        .facts-strip .fact {
+            padding: 10px 12px;
+        }
+
+        .facts-strip strong {
+            display: block;
+            font-size: 22px;
+            color: #28435c;
+        }
+
+        .facts-strip span {
+            display: block;
+            margin-top: 2px;
+            font-size: 15px;
+            color: #666;
+        }
+
+        /* Product photos open in the lightbox */
+        .portfolio-link,
+        .portfolio-link:hover {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
     </style>
 
 </head>
@@ -166,7 +225,7 @@
                     <nav class="navbar navbar-expand-lg">
                         <a class="navbar-brand" href="/">
                             <!-- <img src="images/logo.png" alt="logo" width="55%"> -->
-                            <h3 style="color: white;">A.H. Global Ltd.</h3>
+                            <h3 style="color: white;">A.H. Global Co., Ltd.</h3>
                         </a>
                         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation"
                             aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
@@ -186,6 +245,9 @@
                                 <li class="nav-item">
                                     <a class="nav-link" href="#contact">Contact</a>
                                 </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="ar/" lang="ar" hreflang="ar">العربية</a>
+                                </li>
                             </ul>
                         </div>
                     </nav>
@@ -198,15 +260,30 @@
         <!-- Welcome Slider ==================================== -->
         <section class="hero-area">
             <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
                         <div class="block">
-                            <h2>Welcome to A.H. Global Co. Ltd.</h2>
+                            <h2>Welcome to A.H. Global Co., Ltd.</h2>
                             <p>THE STORE THAT KNOWS ALL</p>
                             <a class="wa-btn" target="_blank" rel="noopener" href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
                                     class="tf-ion-social-whatsapp-outline"></i>Chat on WhatsApp</a>
                         </div>
                     </div>
+                    <div class="col-lg-5 text-center">
+                        <img class="hero-logo" src="images/logo-light.png" alt="A.H. Global Co., Ltd. logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facts strip ==================================== -->
+        <section class="facts-strip">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-6 col-md-3 fact"><strong>Since 2012</strong><span>Serving buyers worldwide</span></div>
+                    <div class="col-6 col-md-3 fact"><strong>Original &amp; OEM</strong><span>Direct from factories</span></div>
+                    <div class="col-6 col-md-3 fact"><strong>Made in Thailand</strong><span>International packing standard</span></div>
+                    <div class="col-6 col-md-3 fact"><strong>Middle East &amp; beyond</strong><span>Saudi Arabia, Bahrain, Lebanon &amp; more</span></div>
                 </div>
             </div>
         </section>
@@ -268,408 +345,498 @@
 
                 <div id="masonry" class="masonry">
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/3.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/3.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/3.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/4.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/4.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/4.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/6.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/6.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/6.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/7.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/7.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/7.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/9.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/9.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/9.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/10.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/10.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/10.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/11.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/11.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/11.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/12.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/12.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/12.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/13.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/13.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/13.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/14.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/14.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/14.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/16.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/16.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/16.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/17.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/17.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/17.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/18.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/18.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/18.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/19.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/19.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/19.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/20.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/20.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/20.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/22.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/22.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/22.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/23.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/23.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/23.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/24.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/24.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/24.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/25.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/25.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/25.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/26.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/26.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/26.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/27.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/27.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/27.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/28.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/28.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/28.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/29.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/29.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/29.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/31.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/31.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/31.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/32.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/32.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/32.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/33.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/33.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/33.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/34.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/34.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/34.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/35.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/35.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/35.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/36.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/36.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/36.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/37.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/37.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/37.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/38.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/38.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/38.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/39.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/39.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/39.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/40.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/40.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/40.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/41.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/41.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/41.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/42.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/42.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/42.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/43.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/43.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/43.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/44.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/44.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/44.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/45.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/45.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/45.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/46.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/46.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/46.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/47.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/47.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/47.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/48.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/48.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/48.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/49.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/49.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/49.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/50.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/50.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/50.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/51.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/51.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/51.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                     <div class="col-md-4 col-sm-6 p-1 roun filter-item grid-item" data-category="design">
+                        <a class="portfolio-link" href="images/products/52.jpg" data-lightbox="products">
                         <div class="portfolio-block">
-                            <img class="img-fluid" src="images/products/52.jpg" alt="Home appliance spare part supplied by A.H. Global Co. Ltd., Thailand">
+                            <img class="img-fluid" src="images/products/52.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand">
                             <div class="caption">
                                 <h4>#a.h.global</h4>
                             </div>
                         </div>
+                        </a>
                     </div>
 
                 </div>
