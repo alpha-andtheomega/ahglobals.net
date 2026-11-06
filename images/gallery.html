@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>
+<html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>
+<html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>
+<html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Product Gallery | A.H. Global Co., Ltd.</title>
+    <meta name="description" content="Photos of original and OEM Made-in-Thailand home appliance parts supplied by A.H. Global Co., Ltd.: washing machine, air conditioner and refrigerator parts.">
+
+    <!-- Social sharing (WhatsApp, Facebook, LinkedIn previews) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Product Gallery | A.H. Global Co., Ltd.">
+    <meta property="og:image" content="https://ahglobals.net/images/logo-full.jpg">
+    <meta property="og:description" content="Photos of original and OEM Made-in-Thailand home appliance parts supplied by A.H. Global Co., Ltd.: washing machine, air conditioner and refrigerator parts.">
+
+    <!-- Business info for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "A.H. Global Co., Ltd.",
+        "alternateName": "شركة إيه إتش جلوبال المحدودة",
+        "logo": "https://ahglobals.net/images/logo-full.jpg",
+        "description": "Supplier and exporter of original and OEM Made-in-Thailand home appliance parts: washing machine, air conditioner and refrigerator parts.",
+        "foundingDate": "2012",
+        "email": "iti_intel@hotmail.com",
+        "telephone": "+66850630372",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "900/31 Office Building 12, Spicy Mall, SV City, Rama 3 Road",
+            "addressLocality": "Bang Phong Phang, Yannawa",
+            "addressRegion": "Bangkok",
+            "postalCode": "10120",
+            "addressCountry": "TH"
+        }
+    }
+    </script>
+
+    <!-- Mobile Specific Meta ================================================== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/ahglobal-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/ahglobal-192.png">
+    <link rel="shortcut icon" href="images/ahglobal-favicon.ico">
+    <link rel="apple-touch-icon" href="images/ahglobal-180.png">
+    <!-- bootstrap.min css -->
+    <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+    <!-- Revo Slider CSS
+    ================================================== -->
+    <!-- RS5.0 Main Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/css/settings.css">
+    <!-- RS5.0 Layers and Navigation Styles -->
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/css/layers.css">
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/css/navigation.css">
+    <!-- REVOLUTION STYLE SHEETS -->
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/fonts/pe-icon-7-stroke/css/pe-icon-7-stroke.css">
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/fonts/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/css/settings.css">
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/css/layers.css">
+    <link rel="stylesheet" type="text/css" href="plugins/revo-slider/css/navigation.css">
+
+    <!-- CSS ================================================== -->
+    <!-- Themefisher Icon font -->
+    <link rel="stylesheet" href="plugins/themefisher-font/style.css">
+    <!-- Lightbox.min css -->
+    <link rel="stylesheet" href="plugins/lightbox2/dist/css/lightbox.min.css">
+    <!-- Slick Carousel -->
+    <link rel="stylesheet" href="plugins/slick-carousel/slick/slick.css">
+    <link rel="stylesheet" href="plugins/slick-carousel/slick/slick-theme.css">
+    <!-- Main Stylesheet -->
+    <!-- <link rel="stylesheet" href="css/all.css"> -->
+    <link rel="stylesheet" href="css/app.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* WhatsApp buttons (hero button + floating button) */
+        .wa-btn,
+        .wa-float {
+            background: #128C7E;
+            color: #fff !important;
+            font-weight: 600;
+            text-decoration: none !important;
+        }
+
+        .wa-btn:hover,
+        .wa-float:hover {
+            background: #0e6f63;
+            color: #fff !important;
+        }
+
+        .wa-btn {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 14px 28px;
+            border-radius: 4px;
+            font-size: 18px;
+        }
+
+        .wa-btn i,
+        .wa-float i {
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+        .wa-float {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 9999;
+            padding: 12px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+        }
+
+        .wa-float i {
+            font-size: 22px;
+        }
+
+        /* "What we supply" list in the About section */
+        .supply-list {
+            list-style: none;
+            margin: 24px 0 0;
+            padding: 0;
+        }
+
+        .supply-list li {
+            padding: 10px 0;
+            font-size: 20px;
+            border-bottom: 1px solid #dcdcdc;
+        }
+
+        /* Navbar: keep the longer company name on one line on small phones */
+        @media (max-width: 420px) {
+            .navbar-brand h3 {
+                font-size: 18px;
+            }
+        }
+
+        /* Logo in the hero */
+        .hero-logo {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 991px) {
+            .hero-logo {
+                max-width: 220px;
+                margin-top: 28px;
+            }
+        }
+
+        /* Facts strip under the hero */
+        .facts-strip {
+            background: #fff;
+            border-top: 3px solid #c8a24a;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 22px 0;
+        }
+
+        .facts-strip .fact {
+            padding: 10px 12px;
+        }
+
+        .facts-strip strong {
+            display: block;
+            font-size: 22px;
+            color: #28435c;
+        }
+
+        .facts-strip span {
+            display: block;
+            margin-top: 2px;
+            font-size: 15px;
+            color: #666;
+        }
+
+        /* Product photos open in the lightbox */
+        .portfolio-link,
+        .portfolio-link:hover {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ---- English / Arabic switch ---- */
+        .lang-btn {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            color: #fff;
+            border-radius: 4px;
+            padding: 3px 14px;
+            font-size: 15px;
+            line-height: 1.6;
+            cursor: pointer;
+        }
+
+        .lang-btn:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .navbar-nav .lang-btn {
+            margin: 6px 0 6px 12px;
+        }
+
+        .navbar > .lang-btn {
+            margin-inline-start: auto;
+            margin-inline-end: 14px;
+        }
+
+        /* ---- Arabic mode (right-to-left) ---- */
+        html[lang="ar"] body,
+        html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3,
+        html[lang="ar"] h4, html[lang="ar"] h5, html[lang="ar"] h6,
+        html[lang="ar"] p, html[lang="ar"] li, html[lang="ar"] a,
+        html[lang="ar"] address, html[lang="ar"] strong, html[lang="ar"] button {
+            font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+        }
+
+        html[dir="rtl"] .navbar-nav.ml-auto {
+            margin-left: 0 !important;
+            margin-right: auto !important;
+        }
+
+        html[dir="rtl"] .navbar-nav .lang-btn {
+            margin: 6px 12px 6px 0;
+        }
+
+        html[dir="rtl"] .hero-area .block,
+        html[dir="rtl"] .about-2 h2,
+        html[dir="rtl"] .about-2 p,
+        html[dir="rtl"] .supply-list,
+        html[dir="rtl"] footer h3,
+        html[dir="rtl"] footer p,
+        html[dir="rtl"] footer ul {
+            text-align: right;
+        }
+
+        html[dir="rtl"] .wa-btn i,
+        html[dir="rtl"] .wa-float i {
+            margin-right: 0;
+            margin-left: 8px;
+        }
+
+        html[dir="rtl"] footer .mr-1 {
+            margin-right: 0 !important;
+            margin-left: 0.25rem !important;
+        }
+
+        html[dir="rtl"] footer .mr-2 {
+            margin-right: 0 !important;
+            margin-left: 0.5rem !important;
+        }
+
+        html[dir="rtl"] .ltr {
+            direction: ltr;
+            unicode-bidi: embed;
+            display: inline-block;
+        }
+
+        html[dir="rtl"] address,
+        html[dir="rtl"] #masonry {
+            direction: ltr;
+        }
+
+        /* Packed & Shipped */
+        .shipments.section {
+            padding: 40px 0 70px;
+        }
+
+        .ship-lead {
+            margin-top: 14px;
+            font-size: 18px;
+            color: #666;
+        }
+
+        /* Chamber of commerce membership */
+        .membership.section {
+            padding: 36px 0 44px;
+            border-top: 1px solid #ececec;
+        }
+
+        .membership-card {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 22px;
+            text-align: center;
+        }
+
+        .membership-card img {
+            display: block;
+            width: 190px;
+            max-width: 60vw;
+            height: auto;
+            border: 1px solid #ddd;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+        }
+
+        .membership-card h3 {
+            margin: 0 0 6px;
+            font-size: 22px;
+            color: #28435c;
+        }
+
+        .membership-card p {
+            margin: 0;
+            font-size: 16px;
+            color: #666;
+        }
+
+        /* ---- Gallery: tidy, uniform tiles ---- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+        }
+
+        .g-tile {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            border-radius: 4px;
+            background: #eef0f2;
+        }
+
+        .g-tile img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .g-tile:hover img {
+            transform: scale(1.05);
+        }
+
+        .g-tile.g-contain {
+            background: #fff;
+            border: 1px solid #eceef0;
+        }
+
+        .g-tile.g-contain img {
+            object-fit: contain;
+        }
+
+        .g-hidden {
+            display: none;
+        }
+
+        .gallery-more {
+            margin-top: 30px;
+        }
+
+        .gallery-btn {
+            display: inline-block;
+            padding: 13px 34px;
+            border: 2px solid #28435c;
+            border-radius: 4px;
+            background: transparent;
+            color: #28435c;
+            font-size: 17px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .gallery-btn:hover {
+            background: #28435c;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 991px) {
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 8px;
+            }
+
+            #products .gallery-grid .g-tile:nth-child(n+9) {
+                display: none;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 6px;
+            }
+
+            #products .gallery-grid .g-tile:nth-child(9) {
+                display: block;
+            }
+        }
+
+        /* Packed & Shipped: small thumbnails, tap to enlarge */
+        .ship-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .ship-thumb {
+            display: block;
+            width: 190px;
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+            border-radius: 4px;
+            background: #eef0f2;
+        }
+
+        .ship-thumb img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .ship-thumb:hover img {
+            transform: scale(1.06);
+        }
+
+        @media (max-width: 575px) {
+            .ship-thumb {
+                width: calc(33.333% - 7px);
+            }
+        }
+
+        /* Gallery page */
+        .hero-area.page-hero {
+            height: auto !important;
+            min-height: 0 !important;
+            padding: 150px 0 60px !important;
+        }
+
+        .page-hero .block {
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        .gallery-cta {
+            margin-top: 50px;
+            padding: 36px 20px;
+            background: #f4f5f7;
+            border-radius: 6px;
+        }
+
+        .gallery-cta h3 {
+            margin-bottom: 8px;
+            color: #28435c;
+        }
+
+        .gallery-cta p {
+            margin-bottom: 0;
+            color: #555;
+        }
+
+        .gallery-back {
+            margin-top: 26px;
+        }
+    </style>
+
+</head>
+<body id="body" data-title-en="Product Gallery | A.H. Global Co., Ltd." data-title-ar="معرض المنتجات | شركة A.H. Global Co., Ltd." data-desc-en="Photos of original and OEM Made-in-Thailand home appliance parts supplied by A.H. Global Co., Ltd.: washing machine, air conditioner and refrigerator parts." data-desc-ar="صور لقطع غيار الأجهزة المنزلية الأصلية وOEM صناعة تايلاندية من شركة A.H. Global Co., Ltd.: قطع الغسالات والمكيّفات والثلاجات.">
+    <!-- Start Preloader ==================================== -->
+    <div id="preloader">
+        <div class="preloader">
+            <div class="sk-circle1 sk-child"></div>
+            <div class="sk-circle2 sk-child"></div>
+            <div class="sk-circle3 sk-child"></div>
+            <div class="sk-circle4 sk-child"></div>
+            <div class="sk-circle5 sk-child"></div>
+            <div class="sk-circle6 sk-child"></div>
+            <div class="sk-circle7 sk-child"></div>
+            <div class="sk-circle8 sk-child"></div>
+            <div class="sk-circle9 sk-child"></div>
+            <div class="sk-circle10 sk-child"></div>
+            <div class="sk-circle11 sk-child"></div>
+            <div class="sk-circle12 sk-child"></div>
+        </div>
+    </div>
+    <!-- End Preloader ==================================== -->
+
+    <!-- Fixed Navigation ==================================== -->
+    <section class="header navigation fixed-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-lg">
+                        <a class="navbar-brand" href="/">
+                            <!-- <img src="images/logo.png" alt="logo" width="55%"> -->
+                            <h3 style="color: white;">A.H. Global Co., Ltd.</h3>
+                        </a>
+                        <button type="button" class="lang-btn js-lang d-lg-none">العربية</button>
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation"
+                            aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="tf-ion-android-menu"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navigation">
+                            <ul class="navbar-nav ml-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="index.html" data-ar="الرئيسية">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="index.html#about" data-ar="من نحن">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="gallery.html" data-ar="منتجاتنا">Our Products</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="index.html#contact" data-ar="اتصل بنا">Contact</a>
+                                </li>
+                                <li class="nav-item">
+                                    <button type="button" class="lang-btn js-lang">العربية</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="hero-area page-hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="block">
+                        <h2 data-ar="معرض المنتجات">Product Gallery</h2>
+                        <p data-ar="المتجر الذي يعرف كل شيء">THE STORE THAT KNOWS ALL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio section gallery-page" id="gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                    <a class="g-tile" href="images/products/3.jpg" data-lightbox="gallery"><img src="images/products/3.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/4.jpg" data-lightbox="gallery"><img src="images/products/4.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/6.jpg" data-lightbox="gallery"><img src="images/products/6.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/new-01.jpg" data-lightbox="gallery"><img src="images/products/new-01.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-contain" href="images/products/new-02.jpg" data-lightbox="gallery"><img src="images/products/new-02.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/new-03.jpg" data-lightbox="gallery"><img src="images/products/new-03.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/new-04.jpg" data-lightbox="gallery"><img src="images/products/new-04.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-contain" href="images/products/new-05.jpg" data-lightbox="gallery"><img src="images/products/new-05.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/new-06.jpg" data-lightbox="gallery"><img src="images/products/new-06.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/new-07.jpg" data-lightbox="gallery"><img src="images/products/new-07.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/7.jpg" data-lightbox="gallery"><img src="images/products/7.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/9.jpg" data-lightbox="gallery"><img src="images/products/9.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/10.jpg" data-lightbox="gallery"><img src="images/products/10.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/11.jpg" data-lightbox="gallery"><img src="images/products/11.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/12.jpg" data-lightbox="gallery"><img src="images/products/12.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/13.jpg" data-lightbox="gallery"><img src="images/products/13.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/14.jpg" data-lightbox="gallery"><img src="images/products/14.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/16.jpg" data-lightbox="gallery"><img src="images/products/16.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/17.jpg" data-lightbox="gallery"><img src="images/products/17.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" href="images/products/18.jpg" data-lightbox="gallery"><img src="images/products/18.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/19.jpg" data-lightbox="gallery"><img src="images/products/19.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/20.jpg" data-lightbox="gallery"><img src="images/products/20.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/22.jpg" data-lightbox="gallery"><img src="images/products/22.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/23.jpg" data-lightbox="gallery"><img src="images/products/23.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/24.jpg" data-lightbox="gallery"><img src="images/products/24.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/25.jpg" data-lightbox="gallery"><img src="images/products/25.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/26.jpg" data-lightbox="gallery"><img src="images/products/26.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/27.jpg" data-lightbox="gallery"><img src="images/products/27.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/28.jpg" data-lightbox="gallery"><img src="images/products/28.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/29.jpg" data-lightbox="gallery"><img src="images/products/29.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/31.jpg" data-lightbox="gallery"><img src="images/products/31.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/32.jpg" data-lightbox="gallery"><img src="images/products/32.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/33.jpg" data-lightbox="gallery"><img src="images/products/33.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/34.jpg" data-lightbox="gallery"><img src="images/products/34.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/35.jpg" data-lightbox="gallery"><img src="images/products/35.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/36.jpg" data-lightbox="gallery"><img src="images/products/36.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/37.jpg" data-lightbox="gallery"><img src="images/products/37.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/38.jpg" data-lightbox="gallery"><img src="images/products/38.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/39.jpg" data-lightbox="gallery"><img src="images/products/39.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/40.jpg" data-lightbox="gallery"><img src="images/products/40.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/41.jpg" data-lightbox="gallery"><img src="images/products/41.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/42.jpg" data-lightbox="gallery"><img src="images/products/42.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/43.jpg" data-lightbox="gallery"><img src="images/products/43.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/44.jpg" data-lightbox="gallery"><img src="images/products/44.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/45.jpg" data-lightbox="gallery"><img src="images/products/45.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/46.jpg" data-lightbox="gallery"><img src="images/products/46.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/47.jpg" data-lightbox="gallery"><img src="images/products/47.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/48.jpg" data-lightbox="gallery"><img src="images/products/48.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/49.jpg" data-lightbox="gallery"><img src="images/products/49.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/50.jpg" data-lightbox="gallery"><img src="images/products/50.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/51.jpg" data-lightbox="gallery"><img src="images/products/51.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/52.jpg" data-lightbox="gallery"><img src="images/products/52.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/new-08.jpg" data-lightbox="gallery"><img src="images/products/new-08.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/new-09.jpg" data-lightbox="gallery"><img src="images/products/new-09.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-hidden" href="images/products/new-10.jpg" data-lightbox="gallery"><img src="images/products/new-10.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="text-center gallery-more">
+                <button type="button" class="gallery-btn" id="gallery-more" data-ar="عرض المزيد من الصور">Show more photos</button>
+            </div>
+
+            <div class="gallery-cta text-center">
+                <h3 data-ar="لا تجد ما تحتاجه؟">Can’t find what you need?</h3>
+                <p data-ar="أرسل لنا صورة القطعة أو تفاصيلها عبر واتساب وسنوفّرها لك.">Send us a photo or the part details on WhatsApp and we’ll source it for you.</p>
+                <a class="wa-btn" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
+                        class="tf-ion-social-whatsapp-outline"></i><span data-ar="تواصل معنا عبر واتساب">Chat on WhatsApp</span></a>
+            </div>
+
+            <p class="text-center gallery-back"><a href="index.html" data-ar="العودة إلى الصفحة الرئيسية">Back to home</a></p>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-one">
+        <div class="top-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-sm-6 mb-4 mb-lg-0">
+                        <h3 data-ar="نبذة عنا">About</h3>
+                        <p data-ar="بصفتنا شركة تجارية، نجمع القطع في شحنة واحدة تصلنا من مصانع وموردين مختلفين يوردون لعلامات تجارية عالمية مثل LG وSamsung وHitachi وToshiba وPanasonic وغيرها.">
+                            Being a trading company we consolidate parts as one shipment which are delivered by
+                            different factories and vendors who are supplying to international brand companies like LG,
+                            Samsung, Hitachi, Toshiba, Panasonic etc.
+                        </p>
+                        <p data-ar="المتجر الذي يعرف كل شيء!">THE STORE THAT KNOWS ALL!</p>
+                    </div>
+                    <!-- End of .col-sm-3 -->
+
+                    <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
+                        <h3 data-ar="روابط سريعة">Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html#about" data-ar="من نحن">About</a></li>
+                            <li><a href="gallery.html" data-ar="منتجاتنا">Our Products</a></li>
+                            <li><a href="index.html#contact" data-ar="اتصل بنا">Contact</a></li>
+                        </ul>
+                    </div>
+                    <!-- End of .col-sm-3 -->
+
+                    <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
+                        <h3 data-ar="معلومات الاتصال">Contact Info</h3>
+                        <ul>
+                            <li><a data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
+                                        class="tf-ion-ios-email mr-2 large"></i><span class="ltr">iti_intel@hotmail.com</span></a></li>
+                            <li><a href="tel:+66850630372"><i
+                                        class="tf-ion-ios-telephone mr-2 large"></i><span class="ltr">+66-850630372</span></a></li>
+                            <li><a target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
+                                        class="tf-ion-social-whatsapp-outline mr-1 large"></i><span class="ltr">+66-850630372</span></a></li>
+                            <li>
+                                <i class="tf-ion-location mr-2 large"></i>
+                                <span>900/31 Office Building 12, Spicy Mall, SV City
+                                    Rama 3 Road, Bang Phong Phang Yannawa, Bangkok 10120
+                                    Thailand</span>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <!-- End of .col-sm-3 -->
+
+                </div>
+            </div> <!-- end container -->
+        </div>
+        <div class="footer-bottom" id="footer-bottom"></div>
+    </footer> <!-- end footer -->
+    <!-- end footer -->
+    <!-- end Footer Area
+========================================== -->
+
+    <!-- Floating WhatsApp button (visible on every screen while scrolling) -->
+    <a class="wa-float" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts" aria-label="Chat on WhatsApp"><i
+            class="tf-ion-social-whatsapp-outline"></i><span data-ar="واتساب">WhatsApp</span></a>
+
+    <!-- 
+Essential Scripts
+=====================================-->
+    <!-- Main jQuery -->
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap 4 -->
+    <script src="plugins/bootstrap/bootstrap.min.js"></script>
+    <!-- Parallax -->
+    <script src="plugins/parallax/jquery.parallax-1.1.3.js"></script>
+    <!-- Masonry -->
+    <script src="plugins/masonry.pkgd.min.js"></script>
+    <!-- ImagesLoaded -->
+    <script src="plugins/imagesloaded.pkgd.min.js"></script>
+    <!-- lightbox -->
+    <script src="plugins/lightbox2/dist/js/lightbox.min.js"></script>
+    <!-- Owl Carousel -->
+    <script src="plugins/slick-carousel/slick/slick.min.js"></script>
+    <!-- Portfolio Filtering -->
+    <script src="plugins/filterzr/jquery.filterizr.min.js"></script>
+    <!-- Smooth Scroll js -->
+    <script src="plugins/smooth-scroll/dist/js/smooth-scroll.min.js"></script>
+    <!-- Form Validation -->
+    <script src="plugins/form-validation/jquery.form.js"></script>
+    <script src="plugins/form-validation/jquery.validate.min.js"></script>
+    <!-- Custom js -->
+    <script type="text/javascript" src="plugins/revo-slider/js/jquery.themepunch.tools.min.js"></script>
+    <script type="text/javascript" src="plugins/revo-slider/js/jquery.themepunch.revolution.min.js"></script>
+
+    <script src="js/script.js"></script>
+    <!-- SLIDER REVOLUTION 5.0 EXTENSIONS  
+        (Load Extensions only on Local File Systems ! 
+        The following part can be removed on Server for On Demand Loading) -->
+    <script type="text/javascript" src="plugins/revo-slider/js/extensions/revolution.extension.actions.min.js"></script>
+    <script type="text/javascript"
+        src="plugins/revo-slider/js/extensions/revolution.extension.carousel.min.js"></script>
+    <script type="text/javascript" src="plugins/revo-slider/js/extensions/revolution.extension.kenburn.min.js"></script>
+    <script type="text/javascript"
+        src="plugins/revo-slider/js/extensions/revolution.extension.layeranimation.min.js"></script>
+    <script type="text/javascript"
+        src="plugins/revo-slider/js/extensions/revolution.extension.migration.min.js"></script>
+    <script type="text/javascript"
+        src="plugins/revo-slider/js/extensions/revolution.extension.navigation.min.js"></script>
+    <script type="text/javascript"
+        src="plugins/revo-slider/js/extensions/revolution.extension.parallax.min.js"></script>
+    <script type="text/javascript"
+        src="plugins/revo-slider/js/extensions/revolution.extension.slideanims.min.js"></script>
+    <script type="text/javascript" src="plugins/revo-slider/js/extensions/revolution.extension.video.min.js"></script>
+
+    <script>
+        /* https://learn.jquery.com/using-jquery-core/document-ready/ */
+        $(document).ready(function () {
+
+            /* footer text is written by the language switch script below */
+
+
+            /* initialize the slider based on the Slider's ID attribute */
+            $('#rev_slider_1').show().revolution({
+                /* options are 'auto', 'fullwidth' or 'fullscreen' */
+                sliderLayout: 'fullscreen',
+                /* basic navigation arrows and bullets */
+                navigation: {
+                    arrows: {
+                        style: "zeus",
+                        enable: true,
+                        hide_onmobile: true,
+                        hide_under: 600,
+                        hide_onleave: true,
+                        hide_delay: 200,
+                        hide_delay_mobile: 1200,
+                        tmp: '<div class="tp-title-wrap">    <div class="tp-arr-imgholder"></div> </div>',
+                        left: {
+                            h_align: "left",
+                            v_align: "center",
+                            h_offset: 30,
+                            v_offset: 0
+                        },
+                        right: {
+                            h_align: "right",
+                            v_align: "center",
+                            h_offset: 30,
+                            v_offset: 0
+                        }
+                    },
+                    bullets: {
+                        enable: false,
+                        hide_onmobile: true,
+                        hide_under: 600,
+                        style: "metis",
+                        hide_onleave: true,
+                        hide_delay: 200,
+                        hide_delay_mobile: 1200,
+                        direction: "horizontal",
+                        h_align: "center",
+                        v_align: "bottom",
+                        h_offset: 0,
+                        v_offset: 30,
+                        space: 5,
+                        tmp: '<span class="tp-bullet-img-wrap"><span class="tp-bullet-image"></span></span><span class="tp-bullet-title">{{title}}</span>'
+                    }
+                }
+            });
+        });
+    </script>
+
+    <!-- English / Arabic switch -->
+    <script>
+        (function () {
+            var T = {
+            "en": {
+                        "wa": "https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts",
+                        "mail": "mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts",
+                        "title": "Home Appliance Parts Supplier & Exporter, Thailand | A.H. Global Co., Ltd.",
+                        "desc": "Bangkok supplier of original and OEM Made-in-Thailand washing machine, air conditioner and refrigerator parts. Exporting worldwide since 2012.",
+                        "alt": "Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand",
+            "shipAlt": "Export shipment loaded by A.H. Global Co., Ltd.",
+            "certAlt": "Thai-Pakistan Chamber of Commerce membership certificate for A.H. Global Co., Ltd.",
+                        "logoAlt": "A.H. Global Co., Ltd. logo",
+                        "toggle": "العربية",
+                        "toggleLabel": "التبديل إلى العربية",
+                        "footer": "<h5>Copyright&copy; {year}. All rights reserved.</h5><h6>Developed by <a href=\"https://www.freelancer.com/u/iabdul97\" target=\"_blank\">Abdullah</a></h6>"
+            },
+            "ar": {
+                        "wa": "https://wa.me/66850630372?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%20%D9%84%D8%AF%D9%8A%D9%83%D9%85",
+                        "mail": "mailto:iti_intel@hotmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9&body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%20%D9%84%D8%AF%D9%8A%D9%83%D9%85",
+                        "title": "مورّد قطع غيار الأجهزة المنزلية في تايلاند | شركة A.H. Global Co., Ltd.",
+                        "desc": "مورّد ومصدّر من بانكوك لقطع غيار الغسالات والمكيّفات والثلاجات الأصلية وOEM صناعة تايلاندية. نصدّر إلى جميع أنحاء العالم منذ عام 2012.",
+                        "alt": "قطعة غيار لجهاز منزلي من شركة A.H. Global Co., Ltd. تايلاند",
+            "shipAlt": "شحنة تصدير محمّلة من A.H. Global Co., Ltd.",
+            "certAlt": "شهادة عضوية الغرفة التجارية التايلاندية الباكستانية لشركة A.H. Global Co., Ltd.",
+                        "logoAlt": "شعار شركة A.H. Global Co., Ltd.",
+                        "toggle": "English",
+                        "toggleLabel": "Switch to English",
+                        "footer": "<h5>&copy; {year}. جميع الحقوق محفوظة.</h5><h6>تطوير: <a href=\"https://www.freelancer.com/u/iabdul97\" target=\"_blank\">Abdullah</a></h6>"
+            }
+};
+            var fontLoaded = false;
+
+            function loadArabicFont() {
+                if (fontLoaded) return;
+                fontLoaded = true;
+                var link = document.createElement('link');
+                link.rel = 'stylesheet';
+                link.href = 'https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap';
+                document.head.appendChild(link);
+            }
+
+            function writeFooter(lang) {
+                var el = document.getElementById('footer-bottom');
+                if (el) el.innerHTML = T[lang].footer.replace('{year}', new Date().getFullYear());
+            }
+
+            function setLang(lang, fromUser) {
+                var x = T[lang];
+                var root = document.documentElement;
+                root.lang = lang;
+                root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                if (lang === 'ar') loadArabicFont();
+
+                document.querySelectorAll('[data-ar]').forEach(function (el) {
+                    if (!el.hasAttribute('data-en')) el.setAttribute('data-en', el.innerHTML);
+                    el.innerHTML = el.getAttribute(lang === 'ar' ? 'data-ar' : 'data-en');
+                });
+                document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = x.wa; });
+                document.querySelectorAll('[data-mail]').forEach(function (a) { a.href = x.mail; });
+                document.querySelectorAll('.g-tile img').forEach(function (img) { img.alt = x.alt; });
+                document.querySelectorAll('.shipments img').forEach(function (img) { img.alt = x.shipAlt; });
+                document.querySelectorAll('.membership img').forEach(function (img) { img.alt = x.certAlt; });
+                var logo = document.querySelector('.hero-logo');
+                if (logo) logo.alt = x.logoAlt;
+                document.title = document.body.getAttribute('data-title-' + lang) || x.title;
+                var meta = document.querySelector('meta[name="description"]');
+                if (meta) meta.setAttribute('content', document.body.getAttribute('data-desc-' + lang) || x.desc);
+                document.querySelectorAll('.js-lang').forEach(function (b) {
+                    b.textContent = x.toggle;
+                    b.setAttribute('aria-label', x.toggleLabel);
+                });
+                writeFooter(lang);
+
+                if (fromUser) {
+                    try { localStorage.setItem('ahg-lang', lang); } catch (e) { }
+                    try {
+                        history.replaceState(null, '', lang === 'ar' ? '#ar' : location.pathname + location.search);
+                    } catch (e) { }
+                }
+            }
+
+            document.querySelectorAll('.js-lang').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    setLang(document.documentElement.lang === 'ar' ? 'en' : 'ar', true);
+                });
+            });
+
+            /* start in Arabic if the link ends in #ar or the visitor chose Arabic last time */
+            var start = 'en';
+            try { if (localStorage.getItem('ahg-lang') === 'ar') start = 'ar'; } catch (e) { }
+            if (location.hash === '#ar') start = 'ar';
+            if (location.hash === '#en') start = 'en';
+            if (start === 'ar') { setLang('ar', false); } else { writeFooter('en'); }
+        })();
+    </script>
+
+    <!-- Hide the membership certificate after its expiry date (set in data-valid-until) -->
+    <script>
+        (function () {
+            var s = document.getElementById('membership');
+            if (!s) return;
+            var until = s.getAttribute('data-valid-until');
+            if (until && new Date() > new Date(until + 'T23:59:59')) s.style.display = 'none';
+        })();
+    </script>
+
+    <!-- Show more photos -->
+    <script>
+        (function () {
+            var btn = document.getElementById('gallery-more');
+            if (!btn) return;
+            var hidden = [].slice.call(document.querySelectorAll('.g-tile.g-hidden'));
+            function update() { if (!hidden.length) btn.parentNode.style.display = 'none'; }
+            btn.addEventListener('click', function () {
+                hidden.splice(0, 20).forEach(function (el) { el.classList.remove('g-hidden'); });
+                update();
+            });
+            update();
+        })();
+    </script>
+</body>
+
+</html>
