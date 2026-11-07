@@ -474,6 +474,43 @@
             color: #555;
         }
 
+        .gallery-intro {
+            margin-bottom: 22px;
+            font-size: 18px;
+            color: #666;
+        }
+
+        .map-btn {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 8px 20px;
+            border: 1px solid #28435c;
+            border-radius: 4px;
+            color: #28435c;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .map-btn:hover {
+            background: #28435c;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        body.show-ids .g-tile::after {
+            content: attr(data-id);
+            position: absolute;
+            left: 4px;
+            top: 4px;
+            padding: 3px 7px;
+            border-radius: 3px;
+            background: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            font: 700 14px/1.2 Arial, sans-serif;
+            pointer-events: none;
+        }
+
         .gallery-back {
             margin-top: 26px;
         }
@@ -628,16 +665,16 @@
                 </div>
 
                 <div class="gallery-grid">
-                    <a class="g-tile" href="images/products/3.jpg" data-lightbox="products"><img src="images/products/3.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/4.jpg" data-lightbox="products"><img src="images/products/4.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/6.jpg" data-lightbox="products"><img src="images/products/6.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/new-01.jpg" data-lightbox="products"><img src="images/products/new-01.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile g-contain" href="images/products/new-02.jpg" data-lightbox="products"><img src="images/products/new-02.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/new-03.jpg" data-lightbox="products"><img src="images/products/new-03.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/new-04.jpg" data-lightbox="products"><img src="images/products/new-04.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile g-contain" href="images/products/new-05.jpg" data-lightbox="products"><img src="images/products/new-05.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/new-06.jpg" data-lightbox="products"><img src="images/products/new-06.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
-                    <a class="g-tile" href="images/products/new-07.jpg" data-lightbox="products"><img src="images/products/new-07.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="3" href="images/products/3.jpg" data-lightbox="products"><img src="images/products/3.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="4" href="images/products/4.jpg" data-lightbox="products"><img src="images/products/4.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="6" href="images/products/6.jpg" data-lightbox="products"><img src="images/products/6.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="new-01" href="images/products/new-01.jpg" data-lightbox="products"><img src="images/products/new-01.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-contain" data-id="new-02" href="images/products/new-02.jpg" data-lightbox="products"><img src="images/products/new-02.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="new-03" href="images/products/new-03.jpg" data-lightbox="products"><img src="images/products/new-03.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="new-04" href="images/products/new-04.jpg" data-lightbox="products"><img src="images/products/new-04.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile g-contain" data-id="new-05" href="images/products/new-05.jpg" data-lightbox="products"><img src="images/products/new-05.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="new-06" href="images/products/new-06.jpg" data-lightbox="products"><img src="images/products/new-06.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
+                    <a class="g-tile" data-id="new-07" href="images/products/new-07.jpg" data-lightbox="products"><img src="images/products/new-07.jpg" alt="Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand" loading="lazy" decoding="async"></a>
                 </div>
                 <div class="text-center gallery-more">
                     <a class="gallery-btn" href="gallery.html" data-ar="عرض المعرض كاملاً">View full gallery</a>
@@ -731,10 +768,11 @@
                             <i class="tf-ion-ios-location"></i>
                             <h4 data-ar="عنوان المكتب">Office Address</h4>
                             <address>
-                                900/31 Office Building 12, Spicy Mall, SV City
+                                <a class="map-link" target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46">900/31 Office Building 12, Spicy Mall, SV City
                                 Rama 3 Road, Bang Phong Phang Yannawa, Bangkok 10120
-                                Thailand
+                                Thailand</a>
                             </address>
+                            <a class="map-btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46" data-ar="افتح في خرائط Google">Open in Google Maps</a>
                         </div>
                     </div>
                 </div>
@@ -778,9 +816,9 @@
                                         class="tf-ion-social-whatsapp-outline mr-1 large"></i><span class="ltr">+66-850630372</span></a></li>
                             <li>
                                 <i class="tf-ion-location mr-2 large"></i>
-                                <span>900/31 Office Building 12, Spicy Mall, SV City
+                                <span><a target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46">900/31 Office Building 12, Spicy Mall, SV City
                                     Rama 3 Road, Bang Phong Phang Yannawa, Bangkok 10120
-                                    Thailand</span>
+                                    Thailand</a></span>
                             </li>
 
                         </ul>
@@ -919,7 +957,7 @@ Essential Scripts
                         "logoAlt": "A.H. Global Co., Ltd. logo",
                         "toggle": "العربية",
                         "toggleLabel": "التبديل إلى العربية",
-                        "footer": "<h5>Copyright&copy; {year}. All rights reserved.</h5><h6>Developed by <a href=\"https://www.freelancer.com/u/iabdul97\" target=\"_blank\">Abdullah</a></h6>"
+                        "footer": "<h5>Copyright&copy; {year}. All rights reserved.</h5><h6>Developed by Ali Irtiza</h6>"
             },
             "ar": {
                         "wa": "https://wa.me/66850630372?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%20%D9%84%D8%AF%D9%8A%D9%83%D9%85",
@@ -932,7 +970,7 @@ Essential Scripts
                         "logoAlt": "شعار شركة A.H. Global Co., Ltd.",
                         "toggle": "English",
                         "toggleLabel": "Switch to English",
-                        "footer": "<h5>&copy; {year}. جميع الحقوق محفوظة.</h5><h6>تطوير: <a href=\"https://www.freelancer.com/u/iabdul97\" target=\"_blank\">Abdullah</a></h6>"
+                        "footer": "<h5>&copy; {year}. جميع الحقوق محفوظة.</h5><h6>تطوير: Ali Irtiza</h6>"
             }
 };
             var fontLoaded = false;
