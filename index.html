@@ -695,6 +695,57 @@
         html[dir="rtl"] .line-mark-s {
             margin: 0 0 0 8px;
         }
+
+        /* ================= Desktop-only: larger contact cards ================= */
+        @media (min-width: 992px) {
+            .contact-grid { gap: 26px; margin-top: 20px; }
+            .c-card { padding: 38px 28px; border-radius: 10px; }
+            .c-card > i { margin-bottom: 10px; font-size: 46px; }
+            .line-mark { margin-bottom: 10px; padding: 5px 16px; font-size: 21px; }
+            .c-card h4 { margin-bottom: 8px; font-size: 25px; }
+            .c-main { font-size: 25px; }
+            .c-actions { gap: 12px; margin-top: 20px; }
+            .c-btn { padding: 13px 28px; font-size: 18px; }
+            .c-address { gap: 20px; margin-top: 26px; padding: 30px 36px; }
+            .c-addr-info > i { font-size: 44px; }
+            .c-address address { font-size: 19px; line-height: 1.6; }
+        }
+
+        /* ================= Design polish (delete this block to undo it) ================= */
+        /* header: thin gold line + soft shadow, language button centred with the menu */
+        .navigation.fixed-top { border-bottom: 3px solid #c8a24a; box-shadow: 0 3px 14px rgba(0, 0, 0, 0.18); }
+        .navbar-nav .nav-lang { display: flex; align-items: center; }
+
+        /* hero: very soft gradient instead of a flat colour */
+        .hero-area { background: linear-gradient(135deg, #30506d 0%, #28435c 50%, #203a52 100%) !important; }
+
+        /* section title bars use the gold from the logo */
+        .title .border { background-color: #c8a24a !important; border-color: #c8a24a !important; }
+
+        /* footer (the blue bar): gold top line, clearer headings, icons lined up */
+        #footer { border-top: 4px solid #c8a24a; }
+        #footer h3 { position: relative; margin-bottom: 20px; padding-bottom: 12px; }
+        #footer h3::after { content: ""; position: absolute; bottom: 0; inset-inline-start: 0; width: 42px; height: 3px; background: #c8a24a; }
+        #footer .foot-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+        #footer .foot-brand img { flex: none; width: 56px; height: 56px; border-radius: 12px; }
+        #footer .foot-brand strong { display: block; color: #fff; font-size: 19px; letter-spacing: 0.3px; }
+        #footer .foot-brand span { display: block; margin-top: 2px; color: #b4c4d3; font-size: 14px; }
+        #footer .foot-links li, #footer .foot-contact li { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+        #footer .foot-contact li a { display: flex; align-items: center; gap: 10px; text-transform: none; }
+        #footer .foot-contact li i { flex: none; width: 22px; margin: 0 !important; font-size: 20px; text-align: center; }
+        #footer .foot-contact li > i { margin-top: 3px !important; }
+        #footer .foot-links a::before { content: "\203A"; margin-inline-end: 8px; color: #c8a24a; font-weight: 700; }
+        html[dir="rtl"] #footer .foot-links a::before { content: "\2039"; }
+        #footer .top-footer a { letter-spacing: 0.3px; }
+        #footer .top-footer a:hover { color: #f0d58a !important; }
+
+        @media (min-width: 768px) {
+            #footer h3 { font-size: 22px; }
+            #footer .top-footer p { font-size: 16px; line-height: 1.85; }
+            #footer .foot-links a, #footer .foot-contact a, #footer .foot-contact li span { font-size: 17px; }
+            #footer .foot-links li, #footer .foot-contact li { margin-bottom: 16px; }
+            #footer .foot-brand strong { font-size: 21px; }
+        }
     </style>
 
 </head>
@@ -748,7 +799,7 @@
                                 <li class="nav-item">
                                     <a class="nav-link" href="#contact" data-ar="اتصل بنا">Contact</a>
                                 </li>
-                                <li class="nav-item">
+                                <li class="nav-item nav-lang">
                                     <button type="button" class="lang-btn js-lang">العربية</button>
                                 </li>
                             </ul>
@@ -768,7 +819,7 @@
                         <div class="block">
                             <h2 data-ar="مرحباً بكم في شركة A.H. Global Co., Ltd.">Welcome to A.H. Global Co., Ltd.</h2>
                             <p data-ar="المتجر الذي يعرف كل شيء">THE STORE THAT KNOWS ALL</p>
-                            <a class="wa-btn" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
+                            <a class="wa-btn" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A"><i
                                     class="tf-ion-social-whatsapp-outline"></i><span data-ar="تواصل معنا عبر واتساب">Chat on WhatsApp</span></a>
                         </div>
                     </div>
@@ -820,11 +871,11 @@
                         </p>
                         <p class="large" data-ar="إذا كنتم مهتمين، يسعدنا تواصلكم معنا عبر &lt;a data-mail href=&quot;#&quot;&gt;البريد الإلكتروني&lt;/a&gt; أو &lt;a href=&quot;tel:+66850630372&quot;&gt;الهاتف&lt;/a&gt; أو &lt;a data-wa target=&quot;_blank&quot; rel=&quot;noopener&quot; href=&quot;#&quot;&gt;واتساب.&lt;/a&gt;">
                             If you are interested, please feel free to contact us through our
-                            <a data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts">email</a>
+                            <a data-mail href="mailto:iti_intel@hotmail.com?subject=Product%20/%20spare%20part%20inquiry&amp;body=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A">email</a>
                             or by
                             <a href="tel:+66850630372">phone</a>
                             or by
-                            <a target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts">WhatsApp.</a>
+                            <a target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A">WhatsApp.</a>
                         </p>
                     </div>
 
@@ -920,7 +971,7 @@
                         <h4 data-ar="واتساب والهاتف">WhatsApp &amp; Phone</h4>
                         <a class="c-main ltr" href="tel:+66850630372">+66-850630372</a>
                         <div class="c-actions">
-                            <a class="c-btn c-wa" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><span data-ar="محادثة واتساب">Chat on WhatsApp</span></a>
+                            <a class="c-btn c-wa" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A"><span data-ar="محادثة واتساب">Chat on WhatsApp</span></a>
                             <a class="c-btn" href="tel:+66850630372"><span data-ar="اتصال">Call</span></a>
                         </div>
                     </div>
@@ -937,9 +988,9 @@
                     <div class="c-card">
                         <i class="tf-ion-android-mail"></i>
                         <h4 data-ar="البريد الإلكتروني">Email</h4>
-                        <a class="c-main ltr" data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts">iti_intel@hotmail.com</a>
+                        <a class="c-main ltr" data-mail href="mailto:iti_intel@hotmail.com?subject=Product%20/%20spare%20part%20inquiry&amp;body=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A">iti_intel@hotmail.com</a>
                         <div class="c-actions">
-                            <a class="c-btn" data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><span data-ar="أرسل بريدًا إلكترونيًا">Send an email</span></a>
+                            <a class="c-btn" data-mail href="mailto:iti_intel@hotmail.com?subject=Product%20/%20spare%20part%20inquiry&amp;body=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A"><span data-ar="أرسل بريدًا إلكترونيًا">Send an email</span></a>
                         </div>
                     </div>
                 </div>
@@ -968,6 +1019,7 @@
                 <div class="row">
                     <div class="col-lg-6 col-sm-6 mb-4 mb-lg-0">
                         <h3 data-ar="نبذة عنا">About</h3>
+                        <div class="foot-brand"><img src="images/ahglobal-192.png" alt="" width="56" height="56" onerror="this.style.display='none'"><div><strong>A.H. Global Co., Ltd.</strong><span data-ar="قطع غيار الأجهزة المنزلية منذ عام 2012">Home appliance parts, since 2012</span></div></div>
                         <p data-ar="بصفتنا شركة تجارية، نجمع القطع في شحنة واحدة تصلنا من مصانع وموردين مختلفين يوردون لعلامات تجارية عالمية مثل LG وSamsung وHitachi وToshiba وPanasonic وغيرها.">
                             Being a trading company we consolidate parts as one shipment which are delivered by
                             different factories and vendors who are supplying to international brand companies like LG,
@@ -979,7 +1031,7 @@
 
                     <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
                         <h3 data-ar="روابط سريعة">Quick Links</h3>
-                        <ul>
+                        <ul class="foot-links">
                             <li><a href="#about" data-ar="من نحن">About</a></li>
                             <li><a href="#products" data-ar="منتجاتنا">Our Products</a></li>
                             <li><a href="#contact" data-ar="اتصل بنا">Contact</a></li>
@@ -989,12 +1041,12 @@
 
                     <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
                         <h3 data-ar="معلومات الاتصال">Contact Info</h3>
-                        <ul>
-                            <li><a data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
+                        <ul class="foot-contact">
+                            <li><a data-mail href="mailto:iti_intel@hotmail.com?subject=Product%20/%20spare%20part%20inquiry&amp;body=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A"><i
                                         class="tf-ion-ios-email mr-2 large"></i><span class="ltr">iti_intel@hotmail.com</span></a></li>
                             <li><a href="tel:+66850630372"><i
                                         class="tf-ion-ios-telephone mr-2 large"></i><span class="ltr">+66-850630372</span></a></li>
-                            <li><a target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
+                            <li><a target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A"><i
                                         class="tf-ion-social-whatsapp-outline mr-1 large"></i><span class="ltr">+66-850630372</span></a></li>
                             <li><a target="_blank" rel="noopener" href="line.html"><span class="line-mark line-mark-s">LINE</span><span data-ar="تواصل معنا عبر LINE">Chat with us on LINE</span></a></li>
                             <li>
@@ -1018,7 +1070,7 @@
 ========================================== -->
 
     <!-- Floating WhatsApp button (visible on every screen while scrolling) -->
-    <a class="wa-float" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts" aria-label="Chat on WhatsApp"><i
+    <a class="wa-float" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A" aria-label="Chat on WhatsApp"><i
             class="tf-ion-social-whatsapp-outline"></i><span data-ar="واتساب">WhatsApp</span></a>
 
     <!-- 
@@ -1130,8 +1182,8 @@ Essential Scripts
         (function () {
             var T = {
             "en": {
-                        "wa": "https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts",
-                        "mail": "mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts",
+                        "wa": "https://wa.me/66850630372?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A",
+                        "mail": "mailto:iti_intel@hotmail.com?subject=Product%20/%20spare%20part%20inquiry&body=Hello%2C%20I%27d%20like%20to%20inquire%20about%20a%20product%20or%20its%20spare%20part.%0A%0APart%20name%20/%20appliance%20model%3A%0AQuantity%3A%0ADestination%20country%3A",
                         "title": "Home Appliance Parts Supplier & Exporter, Thailand | A.H. Global Co., Ltd.",
                         "desc": "Bangkok supplier of original and OEM Made-in-Thailand washing machine, air conditioner and refrigerator parts. Exporting worldwide since 2012.",
                         "alt": "Home appliance spare part supplied by A.H. Global Co., Ltd., Thailand",
@@ -1143,8 +1195,8 @@ Essential Scripts
                         "footer": "<h5>Copyright&copy; {year}. All rights reserved.</h5><h6>Developed by Ali Irtiza</h6><h6>Developer contact: <a href=\"tel:+66628522309\">0628522309</a></h6>"
             },
             "ar": {
-                        "wa": "https://wa.me/66850630372?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%20%D9%84%D8%AF%D9%8A%D9%83%D9%85",
-                        "mail": "mailto:iti_intel@hotmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9&body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%20%D9%84%D8%AF%D9%8A%D9%83%D9%85",
+                        "wa": "https://wa.me/66850630372?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%20%D8%A3%D9%88%20%D9%82%D8%B7%D8%B9%D8%A9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D9%84%D9%87.%0A%0A%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20/%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2%3A%0A%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%0A%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D9%88%D8%AC%D9%87%D8%A9%3A",
+                        "mail": "mailto:iti_intel@hotmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%20/%20%D9%82%D8%B7%D8%B9%D8%A9%20%D8%BA%D9%8A%D8%A7%D8%B1&body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%20%D8%A3%D9%88%20%D9%82%D8%B7%D8%B9%D8%A9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D9%84%D9%87.%0A%0A%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20/%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2%3A%0A%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%0A%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D9%88%D8%AC%D9%87%D8%A9%3A",
                         "title": "مورّد قطع غيار الأجهزة المنزلية في تايلاند | شركة A.H. Global Co., Ltd.",
                         "desc": "مورّد ومصدّر من بانكوك لقطع غيار الغسالات والمكيّفات والثلاجات الأصلية وOEM صناعة تايلاندية. نصدّر إلى جميع أنحاء العالم منذ عام 2012.",
                         "alt": "قطعة غيار لجهاز منزلي من شركة A.H. Global Co., Ltd. تايلاند",
