@@ -514,6 +514,187 @@
         .gallery-back {
             margin-top: 26px;
         }
+
+        /* Email / phone numbers always display exactly as written */
+        a[href^="mailto:"], a[href^="tel:"], .ltr {
+            text-transform: none !important;
+        }
+
+        /* "Click to ..." hints under the contact details */
+        .tap-hint {
+            display: block;
+            margin-top: 2px;
+            font-size: 14px;
+            color: #8a8f98;
+        }
+
+        /* Bottom bar: taller, so the floating WhatsApp button never covers the text */
+        #footer-bottom {
+            padding: 28px 15px 92px !important;
+            text-align: center;
+        }
+
+        #footer-bottom h5 {
+            margin: 0 0 8px;
+            font-size: 17px;
+        }
+
+        #footer-bottom h6 {
+            margin: 0 0 6px;
+            font-size: 16px;
+        }
+
+        #footer-bottom a {
+            text-decoration: underline;
+        }
+
+        /* ---- Contact: three main channels on top, address below ---- */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 10px;
+        }
+
+        .c-card {
+            padding: 20px 16px;
+            border: 1px solid #e3e6ea;
+            border-radius: 8px;
+            background: #fff;
+            text-align: center;
+        }
+
+        .c-card > i {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 30px;
+            line-height: 1;
+            color: #28435c;
+        }
+
+        .line-mark {
+            display: inline-block;
+            margin-bottom: 6px;
+            padding: 3px 10px;
+            border-radius: 5px;
+            background: #06c755;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .c-card h4 {
+            margin: 0 0 4px;
+            font-size: 18px;
+            color: #28435c;
+        }
+
+        .c-main {
+            display: block;
+            font-size: 18px;
+            font-weight: 600;
+            word-break: break-word;
+        }
+
+        .c-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .c-btn {
+            display: inline-block;
+            padding: 8px 18px;
+            border: 1px solid #28435c;
+            border-radius: 4px;
+            color: #28435c;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .c-btn:hover {
+            background: #28435c;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .c-btn.c-wa {
+            border-color: #128C7E;
+            background: #128C7E;
+            color: #fff;
+        }
+
+        .c-btn.c-wa:hover {
+            background: #0e6f63;
+        }
+
+        .c-btn.c-line {
+            border-color: #06c755;
+            background: #06c755;
+            color: #fff;
+        }
+
+        .c-btn.c-line:hover {
+            background: #05a847;
+        }
+
+        .c-address {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin-top: 16px;
+            text-align: start;
+        }
+
+        .c-addr-info {
+            display: flex;
+            flex: 1 1 320px;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .c-addr-info > i {
+            font-size: 30px;
+            line-height: 1;
+            color: #28435c;
+        }
+
+        .c-address address {
+            margin: 0;
+        }
+
+        .line-mark-s {
+            margin: 0 8px 0 0;
+            padding: 1px 7px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 767px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .c-address {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .c-addr-info {
+                flex: 0 0 auto;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        html[dir="rtl"] .line-mark-s {
+            margin: 0 0 0 8px;
+        }
     </style>
 
 </head>
@@ -696,7 +877,6 @@
                     </div>
                 </div>
                 <div class="ship-grid">
-                    <a class="ship-thumb" href="images/products/ship-01.jpg" data-lightbox="shipments"><img src="images/products/ship-01-t.jpg" alt="Export shipment loaded by A.H. Global Co., Ltd." loading="lazy" decoding="async"></a>
                     <a class="ship-thumb" href="images/products/ship-02.jpg" data-lightbox="shipments"><img src="images/products/ship-02-t.jpg" alt="Export shipment loaded by A.H. Global Co., Ltd." loading="lazy" decoding="async"></a>
                     <a class="ship-thumb" href="images/products/ship-03.jpg" data-lightbox="shipments"><img src="images/products/ship-03-t.jpg" alt="Export shipment loaded by A.H. Global Co., Ltd." loading="lazy" decoding="async"></a>
                     <a class="ship-thumb" href="images/products/ship-04.jpg" data-lightbox="shipments"><img src="images/products/ship-04-t.jpg" alt="Export shipment loaded by A.H. Global Co., Ltd." loading="lazy" decoding="async"></a>
@@ -733,50 +913,52 @@
                         </div>
                     </div>
                 </div>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="address-block contact-meta-block">
-                            <i class="tf-ion-android-mail"></i>
-                            <h4 data-ar="راسلنا">Email us</h4>
-                            <p>
-                                <a class="ltr" data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts">iti_intel@hotmail.com</a>
-                            </p>
+
+                <div class="contact-grid">
+                    <div class="c-card">
+                        <i class="tf-ion-social-whatsapp-outline"></i>
+                        <h4 data-ar="واتساب والهاتف">WhatsApp &amp; Phone</h4>
+                        <a class="c-main ltr" href="tel:+66850630372">+66-850630372</a>
+                        <div class="c-actions">
+                            <a class="c-btn c-wa" target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><span data-ar="محادثة واتساب">Chat on WhatsApp</span></a>
+                            <a class="c-btn" href="tel:+66850630372"><span data-ar="اتصال">Call</span></a>
                         </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="phone-block contact-meta-block">
-                            <i class="tf-ion-ios-telephone"></i>
-                            <h4 data-ar="اتصل بنا">Call Us</h4>
-                            <p>
-                                <a class="ltr" href="tel:+66850630372">+66-850630372</a>
-                            </p>
+
+                    <div class="c-card">
+                        <span class="line-mark">LINE</span>
+                        <h4>A.H. Global LINE</h4>
+                        <span class="c-main" data-ar="تواصل معنا عبر LINE">Chat with us on LINE</span>
+                        <div class="c-actions">
+                            <a class="c-btn c-line" target="_blank" rel="noopener" href="line.html"><span data-ar="محادثة عبر LINE">Chat on LINE</span></a>
                         </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="phone-block contact-meta-block">
-                            <i class="tf-ion-social-whatsapp-outline"></i>
-                            <h4 data-ar="واتساب">WhatsApp</h4>
-                            <p>
-                                <a target="_blank" rel="noopener" class="ltr" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts">+66-850630372</a>
-                            </p>
+
+                    <div class="c-card">
+                        <i class="tf-ion-android-mail"></i>
+                        <h4 data-ar="البريد الإلكتروني">Email</h4>
+                        <a class="c-main ltr" data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts">iti_intel@hotmail.com</a>
+                        <div class="c-actions">
+                            <a class="c-btn" data-mail href="mailto:iti_intel@hotmail.com?subject=Inquiry%20about%20Home%20Appliance%20Parts&amp;body=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><span data-ar="أرسل بريدًا إلكترونيًا">Send an email</span></a>
                         </div>
                     </div>
                 </div>
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="address-block contact-meta-block">
-                            <i class="tf-ion-ios-location"></i>
+
+                <div class="c-card c-address">
+                    <div class="c-addr-info">
+                        <i class="tf-ion-ios-location"></i>
+                        <div>
                             <h4 data-ar="عنوان المكتب">Office Address</h4>
                             <address>
                                 <a class="map-link" target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46">900/31 Office Building 12, Spicy Mall, SV City
                                 Rama 3 Road, Bang Phong Phang Yannawa, Bangkok 10120
                                 Thailand</a>
                             </address>
-                            <a class="map-btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46" data-ar="افتح في خرائط Google">Open in Google Maps</a>
                         </div>
                     </div>
+                    <a class="c-btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46"><span data-ar="افتح في خرائط Google">Open in Google Maps</span></a>
                 </div>
-            </div> <!-- end container -->
+            </div>
         </section> <!-- end section -->
     </div>
 
@@ -814,6 +996,7 @@
                                         class="tf-ion-ios-telephone mr-2 large"></i><span class="ltr">+66-850630372</span></a></li>
                             <li><a target="_blank" rel="noopener" data-wa href="https://wa.me/66850630372?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20home%20appliance%20parts"><i
                                         class="tf-ion-social-whatsapp-outline mr-1 large"></i><span class="ltr">+66-850630372</span></a></li>
+                            <li><a target="_blank" rel="noopener" href="line.html"><span class="line-mark line-mark-s">LINE</span><span data-ar="تواصل معنا عبر LINE">Chat with us on LINE</span></a></li>
                             <li>
                                 <i class="tf-ion-location mr-2 large"></i>
                                 <span><a target="_blank" rel="noopener" href="https://maps.app.goo.gl/ggNaxMLFY4UJAYs46">900/31 Office Building 12, Spicy Mall, SV City
@@ -957,7 +1140,7 @@ Essential Scripts
                         "logoAlt": "A.H. Global Co., Ltd. logo",
                         "toggle": "العربية",
                         "toggleLabel": "التبديل إلى العربية",
-                        "footer": "<h5>Copyright&copy; {year}. All rights reserved.</h5><h6>Developed by Ali Irtiza</h6>"
+                        "footer": "<h5>Copyright&copy; {year}. All rights reserved.</h5><h6>Developed by Ali Irtiza</h6><h6>Developer contact: <a href=\"tel:+66628522309\">0628522309</a></h6>"
             },
             "ar": {
                         "wa": "https://wa.me/66850630372?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%20%D9%84%D8%AF%D9%8A%D9%83%D9%85",
@@ -970,7 +1153,7 @@ Essential Scripts
                         "logoAlt": "شعار شركة A.H. Global Co., Ltd.",
                         "toggle": "English",
                         "toggleLabel": "Switch to English",
-                        "footer": "<h5>&copy; {year}. جميع الحقوق محفوظة.</h5><h6>تطوير: Ali Irtiza</h6>"
+                        "footer": "<h5>&copy; {year}. جميع الحقوق محفوظة.</h5><h6>تطوير: Ali Irtiza</h6><h6>للتواصل مع المطوّر: <a class=\"ltr\" href=\"tel:+66628522309\">0628522309</a></h6>"
             }
 };
             var fontLoaded = false;
