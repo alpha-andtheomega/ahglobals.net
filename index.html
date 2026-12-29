@@ -835,7 +835,7 @@
             font-weight: 400;
             font-style: normal;
             font-display: swap;
-            size-adjust: 125%;
+            size-adjust: 140%;
         }
 
         /* In Arabic every piece of text uses Lateef (icons keep their own icon font) */
@@ -845,13 +845,20 @@
             letter-spacing: normal !important;
             word-spacing: normal !important;
             text-transform: none !important;
-            font-synthesis: none;
         }
 
         /* Arabic needs more room between lines */
         html[lang="ar"] p, html[lang="ar"] li, html[lang="ar"] address { line-height: 1.8 !important; }
         html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4 { line-height: 1.5 !important; }
         html[lang="ar"] #home .hero-area .block h2 { line-height: 1.45 !important; }
+
+        /* Arabic readability: darker text (Lateef's strokes are thin) */
+        html[lang="ar"] .app-lead, html[lang="ar"] .ship-lead, html[lang="ar"] .gallery-intro, html[lang="ar"] .supply-note,
+        html[lang="ar"] .hw-step span, html[lang="ar"] .gallery-cta p, html[lang="ar"] .membership-card p,
+        html[lang="ar"] .facts-strip span, html[lang="ar"] .hw-market { color: #222 !important; }
+        html[lang="ar"] .app-note { color: #444 !important; }
+        html[lang="ar"] #footer .top-footer p, html[lang="ar"] #footer .top-footer li, html[lang="ar"] #footer .top-footer a,
+        html[lang="ar"] #footer .foot-brand span { color: #eef3f8 !important; }
     </style>
 
     <!-- Analytics: paste the Umami script tag here once the account exists -->
